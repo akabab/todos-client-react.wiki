@@ -13,7 +13,7 @@ https://www.youtube.com/watch?v=NhTiSfu2LK4&
 
 
 ## React-Create-App
-    # Clean ou uninstall yarn (si yarn fais chier)
+    # uninstall yarn (si yarn fais chier)
     brew uninstall --force yarn
     
     # Generate app in current directory
@@ -45,12 +45,21 @@ add lint scripts in `package.json`
       "lint:css": "stylelint 'src/**/*.css'"
     }
 
-And create `.stylelintrc` config file
+create `.stylelintrc` config file
 
     {
       "extends": "stylelint-config-recommended"
     }
 
+create `.eslintrc` config file
+
+	{
+	  "extends": [
+	    "react-app",
+	    "standard"
+	  ]
+	}
+	
 Fix lint errors
 
     npm run lint:fix
