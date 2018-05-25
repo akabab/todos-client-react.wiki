@@ -71,8 +71,6 @@ commit
 
 ## EditorConfig
 
-https://github.com/akabab/todos/wiki/Guide-Tools-Setup#faire-une-config-commune-de-votre-%C3%A9diteur-avec-editorconfig
-
 [.editorconfig](https://github.com/akabab/todos-client-react/blob/master/.editorconfig)
 
     # top-most EditorConfig file
@@ -95,6 +93,8 @@ commit
 
     git add .editorconfig && git commit -m "add editorconfig"
 
+Si ce n'est pas deja fait, installer le plugin EditorConfig pour votre editeur
+http://editorconfig.org/#download
 
 ## Travis
 
