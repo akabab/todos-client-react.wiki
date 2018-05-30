@@ -33,7 +33,7 @@ commit
 
 
 ## Lint
-    npm install --save-dev eslint eslint-config-standard eslint-plugin-import eslint-plugin-node eslint-plugin-promise eslint-plugin-standard stylelint stylelint-config-recommended
+    npm install --save-dev eslint eslint-config-standard eslint-plugin-import eslint-plugin-node eslint-plugin-promise eslint-plugin-standard stylelint stylelint-config-standard
 
 add lint scripts in `package.json`
 
@@ -41,14 +41,14 @@ add lint scripts in `package.json`
       // ...
       "lint": "npm run lint:js && npm run lint:css",
       "lint:js": "eslint .",
-      "lint:fix": "eslint --fix .",
-      "lint:css": "stylelint 'src/**/*.css'"
+      "lint:css": "stylelint 'src/**/*.css'",
+	  "lint:fix": "eslint --fix . && stylelint --fix 'src/**/*.css'"
     }
 
 create `.stylelintrc` config file
 
     {
-      "extends": "stylelint-config-recommended"
+      "extends": "stylelint-config-standard"
     }
 
 create `.eslintrc` config file
