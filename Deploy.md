@@ -186,13 +186,16 @@ In `package.json`
 "homepage": "https://akabab.github.io/todos-client-react"
 ```
 
-- add a  `predeploy` a  `deploy`  scripts
+- add a `deploy` scripts
 ```
 "scripts": {
   //...
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d build"
+  "deploy": "npm run build && gh-pages -d build"
 }
 ```
+
+- setup github pages (Github settings) to serve branch `gh-pages`
+![belle image](https://i.imgur.com/B7Z08Qj.png)
+
 
 Full procedure -> https://github.com/gitname/react-gh-pages#procedure
