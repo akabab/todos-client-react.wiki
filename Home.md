@@ -11,4 +11,4 @@
 	- [02 Bonus - Redux ft. **Edouard**](https://youtu.be/Wdcg5G4OJ6M)
 - Routing [[video](https://youtu.be/TJKkDJJfvfw)]
 - JSON Web Token
- - [00 Bonus - verify jwt][[video](https://youtu.be/UWkROEPlpMU)][[code](https://github.com/kigiri/wildynov/compare/passwordforget...kigiri:jwtverif?expand=1)]
+    - [00 Bonus - verify jwt][[video](https://youtu.be/UWkROEPlpMU)][[code](https://github.com/kigiri/wildynov/compare/passwordforget...kigiri:jwtverif?expand=1)]
