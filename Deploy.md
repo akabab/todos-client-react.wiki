@@ -7,6 +7,7 @@ https://youtu.be/7q0FP_C832E
   - [Client](#client)
   - [Server](#server)
   - [mySQL](#mysql)
+  - [mongodb](#mongodb)
   - [Helpers](#helpers)
   - [Continuous integration](#continuous-integration)
 - [Github Pages](#github-pages)
@@ -84,6 +85,11 @@ Commit it
 ```
 git add Procfile
 git commit -m "Procfile added"
+```
+
+### mongoDB
+```
+heroku addons:create mongolab
 ```
 
 ### mySQL
