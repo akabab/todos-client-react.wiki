@@ -108,7 +108,7 @@ heroku config | grep CLEARDB_DATABASE_URL
 heroku config:set DATABASE_URL="mysql://...."
 
 # Populate/init database (remote connection)
-mysql -u <USER> -p -h <HOST> <DATABASE> < src/init-db.sql
+mysql -u <USER> -p -h <HOST> -D <DATABASE> < src/init-db.sql
 ```
 
 ### Helpers
